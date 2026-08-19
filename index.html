@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K&Y GOLF STUDIO | トップ</title>
+  <style>
+    :root {
+      --primary-green: #0a2f1d;
+      --ocean-blue: #0f3854;
+      --accent-gold: #c5a059;
+      --bg-light: #f7f9fa;
+      --text-dark: #222222;
+      --text-light: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: sans-serif; color: var(--text-dark); background: var(--bg-light); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ヘッダー共通 */
+    header { position: sticky; top: 0; z-index: 100; background: rgba(10,47,29,0.95); border-bottom: 2px solid var(--accent-gold); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+    .logo { color: var(--text-light); font-size: 1.5rem; font-weight: bold; }
+    .logo span { color: var(--accent-gold); }
+    nav ul { display: flex; list-style: none; gap: 1.5rem; }
+    nav a { color: var(--text-light); font-size: 0.95rem; }
+    nav a:hover, nav a.active { color: var(--accent-gold); }
+
+    /* ヒーロー */
+    .hero { height: 70vh; min-height: 400px; background: linear-gradient(135deg, rgba(10,47,29,0.8), rgba(15,56,84,0.85)), url('hero-bg.jpg') center/cover; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--text-light); padding: 0 1rem; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .btn-cta { display: inline-block; background: linear-gradient(135deg, var(--accent-gold), #dfba73); color: var(--primary-green); padding: 0.8rem 2rem; font-weight: bold; border-radius: 50px; margin-top: 1rem; }
+
+    /* 実績バナー */
+    .banner { background: linear-gradient(90deg, var(--ocean-blue), var(--primary-green)); color: var(--text-light); text-align: center; padding: 2rem 1rem; }
+    .banner h2 { color: var(--accent-gold); font-size: 1.4rem; }
+
+    /* コンテンツ */
+    section { padding: 4rem 5%; max-width: 1000px; margin: 0 auto; text-align: center; }
+    .btn-more { display: inline-block; border: 2px solid var(--ocean-blue); color: var(--ocean-blue); padding: 0.5rem 1.5rem; border-radius: 5px; margin-top: 1rem; font-weight: bold; }
+
+    footer { background: var(--primary-green); color: var(--text-light); text-align: center; padding: 2rem 1rem; margin-top: 3rem; border-top: 3px solid var(--accent-gold); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">K&Y <span>GOLF STUDIO</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">ホーム</a></li>
+        <li><a href="about.html">代表紹介</a></li>
+        <li><a href="price.html">料金プラン</a></li>
+        <li><a href="access.html">アクセス</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>K&Y Golf Studioへようこそ</h1>
+      <p>代表 宮川勝大 による直接指導で、あなたのゴルフが変わる。</p>
+      <a href="price.html" class="btn-cta">料金プランを見る</a>
+    </div>
+  </div>
+
+  <div class="banner">
+    <h2>🏆 確かな指導力と実績</h2>
+    <p>全国大会上位ジュニアゴルファーも多数輩出！</p>
+  </div>
+
+  <section>
+    <h2>コンセプト</h2>
+    <p>初心者から本格的なアスリート志向の方まで、個々に合わせたスイング理論でサポートいたします。</p>
+    <a href="about.html" class="btn-more">代表・スクール紹介へ</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 K&Y GOLF STUDIO</p>
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>料金プラン | K&Y GOLF STUDIO</title>
+  <style>
+    :root { --primary-green: #0a2f1d; --ocean-blue: #0f3854; --accent-gold: #c5a059; --bg-light: #f7f9fa; --text-dark: #222; --text-light: #fff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: sans-serif; color: var(--text-dark); background: var(--bg-light); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    header { position: sticky; top: 0; z-index: 100; background: rgba(10,47,29,0.95); border-bottom: 2px solid var(--accent-gold); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+    .logo { color: var(--text-light); font-size: 1.5rem; font-weight: bold; }
+    .logo span { color: var(--accent-gold); }
+    nav ul { display: flex; list-style: none; gap: 1.5rem; }
+    nav a { color: var(--text-light); }
+    nav a:hover, nav a.active { color: var(--accent-gold); }
+
+    .page-title { background: var(--ocean-blue); color: var(--text-light); text-align: center; padding: 3rem 1rem; }
+    
+    section { padding: 4rem 5%; max-width: 1100px; margin: 0 auto; }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+    .price-card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+    .price-head { background: var(--primary-green); color: #fff; padding: 1.5rem; text-align: center; }
+    .price-head.blue { background: var(--ocean-blue); }
+    .price-head.gold { background: var(--accent-gold); color: var(--primary-green); }
+    .price-body { padding: 2rem; }
+    .price-item { display: flex; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px dashed #eee; }
+    .price-num { font-weight: bold; color: var(--ocean-blue); font-size: 1.1rem; }
+
+    footer { background: var(--primary-green); color: var(--text-light); text-align: center; padding: 2rem 1rem; margin-top: 3rem; border-top: 3px solid var(--accent-gold); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">K&Y <span>GOLF STUDIO</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="about.html">代表紹介</a></li>
+        <li><a href="price.html" class="active">料金プラン</a></li>
+        <li><a href="access.html">アクセス</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <h1>料金プラン（PRICE）</h1>
+    <p>ライフスタイルや目標に合わせて選べる明確な料金体系をご案内します</p>
+  </div>
+
+  <section>
+    <div class="price-grid">
+      
+      <!-- 一般コース -->
+      <div class="price-card">
+        <div class="price-head">
+          <h3>一般コース</h3>
+        </div>
+        <div class="price-body">
+          <div class="price-item"><span>1時間レッスン</span><span class="price-num">4,000円</span></div>
+          <div class="price-item"><span>3回券</span><span class="price-num">11,000円</span></div>
+          <div class="price-item"><span>5回券</span><span class="price-num">17,000円</span></div>
+        </div>
+      </div>
+
+      <!-- ジュニアコース -->
+      <div class="price-card">
+        <div class="price-head blue">
+          <h3>ジュニアコース</h3>
+        </div>
+        <div class="price-body">
+          <div class="price-item"><span>1時間レッスン</span><span class="price-num">3,000円</span></div>
+          <div class="price-item"><span>3回券</span><span class="price-num">8,000円</span></div>
+          <div class="price-item"><span>5回券</span><span class="price-num">13,000円</span></div>
+        </div>
+      </div>
+
+      <!-- 通い放題 -->
+      <div class="price-card">
+        <div class="price-head gold">
+          <h3>通い放題プラン</h3>
+        </div>
+        <div class="price-body">
+          <p style="font-size:0.85rem; color:#666; text-align:center; margin-bottom:1rem;">※ジュニア限定プラン</p>
+          <div class="price-item" style="border:none; text-align:center; display:block;">
+            <span>月額定額料金</span><br>
+            <span class="price-num" style="font-size:1.8rem; color:var(--primary-green);">15,000円 / 月</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 K&Y GOLF STUDIO</p>
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アクセス | K&Y GOLF STUDIO</title>
+  <style>
+    :root { --primary-green: #0a2f1d; --ocean-blue: #0f3854; --accent-gold: #c5a059; --bg-light: #f7f9fa; --text-dark: #222; --text-light: #fff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: sans-serif; color: var(--text-dark); background: var(--bg-light); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    header { position: sticky; top: 0; z-index: 100; background: rgba(10,47,29,0.95); border-bottom: 2px solid var(--accent-gold); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+    .logo { color: var(--text-light); font-size: 1.5rem; font-weight: bold; }
+    .logo span { color: var(--accent-gold); }
+    nav ul { display: flex; list-style: none; gap: 1.5rem; }
+    nav a { color: var(--text-light); }
+    nav a:hover, nav a.active { color: var(--accent-gold); }
+
+    .page-title { background: var(--primary-green); color: var(--text-light); text-align: center; padding: 3rem 1rem; }
+
+    section { padding: 4rem 5%; max-width: 1000px; margin: 0 auto; }
+    .access-card { background: #fff; border-radius: 10px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-left: 5px solid var(--ocean-blue); }
+    .access-card h2 { color: var(--primary-green); margin-bottom: 1rem; }
+
+    footer { background: var(--primary-green); color: var(--text-light); text-align: center; padding: 2rem 1rem; margin-top: 3rem; border-top: 3px solid var(--accent-gold); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">K&Y <span>GOLF STUDIO</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="about.html">代表紹介</a></li>
+        <li><a href="price.html">料金プラン</a></li>
+        <li><a href="access.html" class="active">アクセス</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <h1>アクセス（ACCESS）</h1>
+    <p>福岡市東区・久留米市の2拠点にてレッスンを行っております</p>
+  </div>
+
+  <section>
+    
+    <div class="access-card">
+      <h2>【大岳会場】大岳ショートコース</h2>
+      <p><strong>所在地:</strong> 〒811-0322 福岡県福岡市東区大岳4丁目3-1</p>
+      <p><strong>レッスン特徴:</strong> ショートコースでの実戦的なアプローチ＆コースレッスン</p>
+    </div>
+
+    <div class="access-card">
+      <h2>【久留米会場】フェニックスゴルフ</h2>
+      <p><strong>所在地:</strong> 〒839-0852 福岡県久留米市高良内町</p>
+      <p><strong>レッスン特徴:</strong> 広々とした練習場でのフォーム改善・スイングチェック</p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>&copy; 2026 K&Y GOLF STUDIO</p>
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>代表紹介 | K&Y GOLF STUDIO</title>
+  <style>
+    :root { --primary-green: #0a2f1d; --ocean-blue: #0f3854; --accent-gold: #c5a059; --bg-light: #f7f9fa; --text-dark: #222; --text-light: #fff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: sans-serif; color: var(--text-dark); background: var(--bg-light); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    header { position: sticky; top: 0; z-index: 100; background: rgba(10,47,29,0.95); border-bottom: 2px solid var(--accent-gold); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+    .logo { color: var(--text-light); font-size: 1.5rem; font-weight: bold; }
+    .logo span { color: var(--accent-gold); }
+    nav ul { display: flex; list-style: none; gap: 1.5rem; }
+    nav a { color: var(--text-light); }
+    nav a:hover, nav a.active { color: var(--accent-gold); }
+
+    .page-title { background: var(--ocean-blue); color: var(--text-light); text-align: center; padding: 3rem 1rem; }
+
+    section { padding: 4rem 5%; max-width: 900px; margin: 0 auto; }
+    .profile-box { background: #fff; padding: 3rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; }
+    .profile-img img { width: 220px; height: 220px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent-gold); }
+    .profile-text { flex: 1 1 300px; }
+    .profile-text h2 { color: var(--primary-green); margin-bottom: 0.5rem; }
+    .profile-text .subtitle { color: var(--ocean-blue); font-weight: bold; margin-bottom: 1.5rem; }
+
+    footer { background: var(--primary-green); color: var(--text-light); text-align: center; padding: 2rem 1rem; margin-top: 3rem; border-top: 3px solid var(--accent-gold); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">K&Y <span>GOLF STUDIO</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="about.html" class="active">代表紹介</a></li>
+        <li><a href="price.html">料金プラン</a></li>
+        <li><a href="access.html">アクセス</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <h1>代表・プロインストラクター紹介</h1>
+  </div>
+
+  <section>
+    <div class="profile-box">
+      <div class="profile-img">
+        <img src="miyagawa-photo.jpg" alt="代表 宮川勝大">
+      </div>
+      <div class="profile-text">
+        <h2>宮川 勝大</h2>
+        <p class="subtitle">K&Y GOLF STUDIO 代表</p>
+        <p>皆様のゴルフライフを豊かにするため、お一人おひとりのレベル・骨格に合わせた指導を追求しています。</p>
+        <br>
+        <p>当スクールではジュニア指導において**「全国大会上位進出」**などの実績を持つジュニアゴルファーを多数輩出してまいりました。</p>
+        <p>初心者の方から、さらなる高みを目指すアスリートゴルファーまでお気軽にご相談ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 K&Y GOLF STUDIO</p>
+  </footer>
+
+</body>
+</html>
